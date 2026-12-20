@@ -1,0 +1,20 @@
+# Private Instagram data
+data/
+*.json
+
+# Personal visualizations
+*.png
+*.gif
+*.mp4
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+
+#private project report
+instagram social network analysis report.txt
